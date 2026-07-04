@@ -1,0 +1,16 @@
+{
+  "name": "cutter-ops-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal WebSocket relay for Cutter Ops multiplayer - deploy on Railway so both host and joiners connect outbound, avoiding port forwarding/UPnP.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  }
+}
